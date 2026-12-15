@@ -48,3 +48,4 @@ Add Nombre Apellido
 - César Feijoo
 - Alejandro Gomez
 - Piero Donayre
+- Juan Manuel Cuadrado Muñiz
