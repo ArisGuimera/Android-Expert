@@ -46,4 +46,5 @@ Add Nombre Apellido
 - Diego Mañas
 - Luis Estrada
 - César Feijoo
+- Alejandro Gomez
 - Piero Donayre
