@@ -47,3 +47,4 @@ Add Nombre Apellido
 - Luis Estrada
 - César Feijoo
 - Alejandro Gomez
+- Piero Donayre
