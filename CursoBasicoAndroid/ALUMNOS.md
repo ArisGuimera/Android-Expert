@@ -49,3 +49,4 @@ Add Nombre Apellido
 - Alejandro Gomez
 - Piero Donayre
 - Juan Manuel Cuadrado Muñiz
+- Lucia Cabezas Santos
